@@ -1,0 +1,74 @@
+.dashboard-container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 30px 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 32px rgba(60,60,90,0.12);
+}
+
+h2 {
+  text-align: center;
+  color: #0a66c2;
+  margin-bottom: 24px;
+}
+
+.personalize-form .input-group {
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #444;
+  font-weight: 500;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border: 1.5px solid #0a66c2;
+}
+
+.personalize-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0a66c2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.personalize-btn:hover {
+  background: #004182;
+}
+
+.message-preview {
+  margin-top: 32px;
+}
+
+.preview-box {
+  background: #f5f8fa;
+  border: 1px solid #e1e9ee;
+  border-radius: 8px;
+  padding: 18px;
+  min-height: 56px;
+  color: #222;
+  font-size: 1.06rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
